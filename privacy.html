@@ -1,0 +1,574 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0a0a0f" />
+    <meta
+      name="description"
+      content="Privacy Policy for Finance Pilot — what data is collected, how it is used, third parties involved, retention, and user rights."
+    />
+    <title>Privacy Policy — Finance Pilot</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="site-header">
+        <a class="brand" href="./index.html" aria-label="Finance Pilot home">
+          <span class="brand-mark" aria-hidden="true">FP</span>
+          <span class="brand-name">Finance Pilot <span>· Legal</span></span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="./index.html">Home</a>
+          <a href="./privacy.html" aria-current="page">Privacy</a>
+          <a href="./terms.html">Terms</a>
+        </nav>
+      </header>
+
+      <main>
+        <h1>Privacy Policy &mdash; Finance Pilot</h1>
+        <p class="page-meta">
+          <span><strong>Effective date:</strong> 2026-05-02</span>
+          <span><strong>Last updated:</strong> 2026-05-02</span>
+        </p>
+
+        <p>
+          This Privacy Policy explains how
+          <strong>Finance Pilot (operated by Enmanuel Perez)</strong> (&ldquo;we&rdquo;,
+          &ldquo;us&rdquo;, &ldquo;our&rdquo;), the operator of the <strong>Finance Pilot</strong>
+          mobile application and related backend services (collectively, the &ldquo;Service&rdquo;),
+          collects, uses, shares, and protects information when you use the Service.
+        </p>
+
+        <p>
+          By using Finance Pilot you agree to the practices described here. If you do not agree, do
+          not use the Service.
+        </p>
+
+        <h2>1. Who we are and how to contact us</h2>
+        <ul>
+          <li><strong>Operator:</strong> Finance Pilot (operated by Enmanuel Perez)</li>
+          <li><strong>Location:</strong> New York, NY, United States</li>
+          <li>
+            <strong>Privacy contact email:</strong>
+            <a href="mailto:cunningbruiser@gmail.com">cunningbruiser@gmail.com</a>
+          </li>
+          <li><strong>App package:</strong> <code>app.financepilot.android</code></li>
+        </ul>
+        <p>
+          For privacy questions, data access requests, or deletion requests, email the address
+          above with the subject line <strong>&ldquo;Privacy Request &mdash; Finance Pilot&rdquo;</strong>.
+        </p>
+
+        <h2>2. Summary (plain-English)</h2>
+        <ul>
+          <li>
+            Most of your financial entries (income, debts, expenses, budget, goals) are stored
+            <strong>locally on your device</strong>. We do not upload them to our servers in the
+            normal course of using the app.
+          </li>
+          <li>
+            When you use AI features, the
+            <strong>specific text you submit for that request</strong> (for example, a question or
+            extracted text from a document you imported) is sent to our backend and forwarded to a
+            third-party AI provider (Anthropic and/or OpenAI) to generate a response.
+          </li>
+          <li>
+            We collect a minimum amount of account, billing, and abuse-prevention data on our
+            servers (email, Google account ID if you sign in with Google, hashed device
+            fingerprint, hashed IP, purchase records, AI usage metadata).
+          </li>
+          <li>
+            We do <strong>not</strong> sell your personal information. We do not use your financial
+            entries to train AI models.
+          </li>
+          <li>
+            You can request access, correction, or deletion of your data at any time.
+          </li>
+        </ul>
+
+        <h2>3. Information we collect</h2>
+
+        <h3>3.1 Information you provide directly</h3>
+        <p><strong>Account information.</strong> When you create an account or sign in:</p>
+        <ul>
+          <li>Email address</li>
+          <li>Password hash (we never store your raw password) &mdash; for email/password sign-in</li>
+          <li>Google account ID and email &mdash; if you sign in with Google</li>
+          <li>Email-verification status</li>
+        </ul>
+
+        <p>
+          <strong>Financial information you enter into the app</strong> (income, debts, balances,
+          expenses, budget allocations, savings goals, scenario inputs, etc.).
+          <strong>This is stored locally on your device</strong> in browser storage
+          (<code>localStorage</code>) and is <strong>not uploaded to our servers</strong> unless:
+        </p>
+        <ul>
+          <li>
+            (a) you explicitly use a feature that requires it (such as an AI analysis that needs
+            that data as input); or
+          </li>
+          <li>
+            (b) you opt in to Google Drive backup, in which case the data is uploaded to your own
+            Google Drive account (not to us &mdash; see Section 6).
+          </li>
+        </ul>
+
+        <p>
+          <strong>AI request content.</strong> When you use AI features (Quick Insight, Deep
+          Analysis, Document Import, Finance Assistant), the prompt, the relevant snapshot of your
+          financial data, and any document text you import are transmitted to our backend and to
+          the AI provider that processes the request. See Section 4.
+        </p>
+
+        <p>
+          <strong>Imported document content.</strong> When you use Document Import, the file you
+          upload is parsed for text on your device (using <code>pdf.js</code>) and the extracted
+          text is sent to our backend for AI processing. Files are subject to a maximum size limit
+          (currently 15&nbsp;MB) and a maximum extracted-text length.
+        </p>
+
+        <p>
+          <strong>Support correspondence.</strong> If you contact us, we keep the messages and any
+          information you include.
+        </p>
+
+        <h3>3.2 Information collected automatically</h3>
+        <p><strong>Authentication and session data.</strong> When you sign in:</p>
+        <ul>
+          <li>A hashed refresh token tied to your session</li>
+          <li>The IP address and User-Agent string of the request, stored on the session record</li>
+          <li>Session timestamps (created, expired, revoked)</li>
+        </ul>
+
+        <p><strong>Billing and credit data.</strong> When you purchase or use credits:</p>
+        <ul>
+          <li>Credit account balance, reserved balance, lifetime totals</li>
+          <li>A ledger of credit movements (purchase, usage, refund, etc.)</li>
+          <li>
+            Purchase orders, including the billing-provider reference (Google Play purchase token
+            or Stripe session/payment-intent ID), package code, price, and timestamps
+          </li>
+          <li>
+            AI usage records, including request type, AI provider, model, token counts, status, and
+            timestamps
+          </li>
+        </ul>
+        <p>
+          We do <strong>not</strong> store your credit card or other payment-instrument details.
+          Payments are handled by Google Play Billing or Stripe (see Section 6).
+        </p>
+
+        <p>
+          <strong>Abuse-prevention and safety data.</strong> To prevent fraud and trial-credit
+          abuse, we record:
+        </p>
+        <ul>
+          <li>
+            A salted <strong>hash</strong> of a client-supplied device fingerprint &mdash; never the
+            raw fingerprint
+          </li>
+          <li>
+            A salted <strong>hash</strong> of your IP address &mdash; never the raw IP, except
+            where stored briefly on the session record
+          </li>
+          <li>Account age, trial-grant status, and a small number of risk/trust signals</li>
+          <li>Logged abuse events when our anti-abuse logic flags suspicious activity</li>
+        </ul>
+
+        <p>
+          <strong>Idempotency keys</strong> sent by the client to prevent duplicate billing or AI
+          charges, retained for a short period.
+        </p>
+
+        <p>
+          <strong>Server logs.</strong> Our server emits structured JSON logs (via Pino/Fastify)
+          for observability and security. Logs may include request metadata such as path, status,
+          latency, and a hashed IP/session identifier. Logs are retained on a rolling basis for
+          operational and security purposes.
+        </p>
+
+        <p>
+          We do <strong>not</strong> include third-party analytics SDKs (e.g., Firebase Analytics,
+          Google Analytics for Firebase, Crashlytics) at this time. If we add any in the future, we
+          will update this policy and the Google Play Data Safety disclosure before they are
+          activated.
+        </p>
+
+        <h2>4. How AI features work and what is shared</h2>
+        <p>
+          Finance Pilot uses third-party AI providers to power features such as Quick Insight,
+          Deep Analysis, Document Import, and the Finance Assistant chat.
+        </p>
+
+        <p>
+          <strong>What is sent to the AI provider.</strong> When you trigger an AI feature, the
+          following may be transmitted from our backend to the provider:
+        </p>
+        <ul>
+          <li>The system and user prompts our app constructs for that feature</li>
+          <li>
+            A snapshot of the relevant portion of your financial data needed to answer the
+            question (for example, your debts list when you ask a debts-related question)
+          </li>
+          <li>The text extracted from any document you imported for that request</li>
+          <li>The chat history within an Assistant session, so the model can respond in context</li>
+        </ul>
+
+        <p><strong>Providers we use:</strong></p>
+        <ul>
+          <li><strong>Anthropic, PBC</strong> &mdash; Claude models, via the Anthropic API.</li>
+          <li><strong>OpenAI, L.L.C.</strong> &mdash; GPT models, via the OpenAI API.</li>
+        </ul>
+
+        <p>
+          The provider used for a given request depends on the feature and routing configuration.
+          We pass requests through the provider&rsquo;s commercial API, which is generally covered
+          by API/business-tier terms (data is <strong>not</strong> used to train the
+          providers&rsquo; general models). See:
+        </p>
+        <ul>
+          <li>
+            Anthropic:
+            <a href="https://www.anthropic.com/legal/privacy" rel="noopener noreferrer">https://www.anthropic.com/legal/privacy</a>
+          </li>
+          <li>
+            OpenAI:
+            <a href="https://openai.com/policies/privacy-policy" rel="noopener noreferrer">https://openai.com/policies/privacy-policy</a>
+          </li>
+          <li>
+            OpenAI API data usage:
+            <a
+              href="https://openai.com/policies/api-data-usage-policies"
+              rel="noopener noreferrer"
+              >https://openai.com/policies/api-data-usage-policies</a
+            >
+          </li>
+        </ul>
+
+        <p>
+          <strong>What we store about AI requests.</strong> On our servers we store the request
+          type, AI provider, model name, estimated and actual token counts, credit cost, status,
+          and timestamps. We <strong>do not</strong> store the full prompt content or the
+          AI&rsquo;s response on our servers as a long-term record; transient processing data may
+          exist briefly in memory, error logs, or transport-level caches.
+        </p>
+
+        <p>
+          <strong>No model training on your data.</strong> We do not use your prompts, financial
+          data, or AI responses to train our own models. We rely on the API providers&rsquo;
+          default no-training configurations for commercial API traffic.
+        </p>
+
+        <p>
+          <strong>AI output is informational only.</strong> AI responses can be inaccurate,
+          incomplete, or out of date. They are <strong>not financial advice</strong>. See the
+          <a href="./terms.html">Terms of Service</a>.
+        </p>
+
+        <h2>5. How we use your information</h2>
+        <p>We use your information to:</p>
+        <ul>
+          <li>Provide and operate the Service (authenticate you, render screens, store entries, run AI requests)</li>
+          <li>Process purchases of credits and maintain accurate balances and ledgers</li>
+          <li>Verify and acknowledge Google Play and Stripe purchases</li>
+          <li>Detect and prevent fraud, trial-credit abuse, and other misuse</li>
+          <li>Enforce our Terms of Service</li>
+          <li>Provide customer support</li>
+          <li>Comply with legal obligations and respond to lawful requests</li>
+          <li>
+            Improve the reliability and accuracy of our cost/credit estimates (using only token
+            counts and request metadata, not prompt content)
+          </li>
+        </ul>
+        <p>We do not use your information for advertising or to build cross-app advertising profiles.</p>
+
+        <h2>6. Third-party services we rely on</h2>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Service</th>
+                <th>Purpose</th>
+                <th>What is shared</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Google Sign-In</strong> (Google LLC)</td>
+                <td>Optional sign-in method</td>
+                <td>
+                  Your Google ID token, which we verify and from which we extract email, Google
+                  account ID, and email-verification status
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Google Play Billing</strong> (Google LLC)</td>
+                <td>In-app purchases of credits on Android</td>
+                <td>
+                  Purchase tokens; we verify purchases server-side via the Google Play Developer
+                  API
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Stripe, Inc.</strong></td>
+                <td>Web/desktop credit purchases (where offered)</td>
+                <td>
+                  Checkout session ID, payment intent ID, package, price, and webhook events. Card
+                  data is handled directly by Stripe; we never see it.
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Anthropic, PBC</strong></td>
+                <td>AI features (Claude models)</td>
+                <td>
+                  AI prompt content, financial-data snapshots, document text &mdash; only for the
+                  requested operation
+                </td>
+              </tr>
+              <tr>
+                <td><strong>OpenAI, L.L.C.</strong></td>
+                <td>AI features (GPT models)</td>
+                <td>
+                  AI prompt content, financial-data snapshots, document text &mdash; only for the
+                  requested operation
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Google Drive API</strong> (Google LLC)</td>
+                <td>
+                  Optional user-initiated backup/restore of app data to <strong>your own</strong>
+                  Google Drive
+                </td>
+                <td>
+                  Your app data file is stored in your Drive <code>appDataFolder</code>. We do not
+                  receive a copy.
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Hosting / infrastructure</strong></td>
+                <td>Running the backend</td>
+                <td>Standard request metadata necessary for the platform to deliver requests</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>We may add or change service providers; if we do, we will update this policy.</p>
+
+        <h2>7. Legal bases (for users in the EEA / UK)</h2>
+        <p>Where the EU/UK GDPR applies, we rely on these legal bases:</p>
+        <ul>
+          <li>
+            <strong>Performance of a contract</strong> &mdash; to provide the Service you signed up
+            for
+          </li>
+          <li>
+            <strong>Legitimate interests</strong> &mdash; security, fraud and abuse prevention,
+            service improvement, billing integrity
+          </li>
+          <li><strong>Consent</strong> &mdash; for optional features such as Google Drive backup</li>
+          <li>
+            <strong>Compliance with legal obligations</strong> &mdash; tax, accounting, lawful
+            requests
+          </li>
+        </ul>
+        <p>You may withdraw consent at any time; withdrawal does not affect prior processing.</p>
+
+        <h2>8. How we share information</h2>
+        <p>We share information only as follows:</p>
+        <ul>
+          <li>
+            <strong>Service providers / processors</strong> acting on our behalf (hosting, AI
+            providers, billing providers, email if applicable), under contracts that require
+            appropriate confidentiality and security.
+          </li>
+          <li>
+            <strong>Legal and safety</strong> &mdash; when required by law, valid legal process, or
+            to protect our rights, users, or the public.
+          </li>
+          <li>
+            <strong>Business transfers</strong> &mdash; if we are involved in a merger,
+            acquisition, financing, or sale of assets, your information may be transferred as part
+            of that transaction; we will provide notice before your information becomes subject to
+            a different privacy policy.
+          </li>
+        </ul>
+        <p>
+          We do <strong>not</strong> sell your personal information, and we do not
+          &ldquo;share&rdquo; personal information for cross-context behavioral advertising as
+          those terms are defined under the California Consumer Privacy Act / California Privacy
+          Rights Act (CCPA/CPRA).
+        </p>
+
+        <h2>9. Data retention</h2>
+        <ul>
+          <li>
+            <strong>Account data</strong> (email, Google ID, password hash): retained while your
+            account is active and for a reasonable period afterward to complete deletion, defend
+            legal claims, or comply with law.
+          </li>
+          <li>
+            <strong>Sessions:</strong> typically retained until expiration plus a short audit
+            window; revoked sessions retained for a brief period for security investigation.
+          </li>
+          <li>
+            <strong>Credit ledger, purchase orders, AI usage logs:</strong> retained for as long as
+            required for accounting, tax, fraud-investigation, refund-processing, and dispute
+            purposes (typically up to 7 years, or longer where required by law).
+          </li>
+          <li>
+            <strong>Abuse signals, abuse events, device-claim hashes:</strong> retained while
+            needed to detect and prevent abuse.
+          </li>
+          <li><strong>Idempotency keys:</strong> short-lived (typically 24 hours).</li>
+          <li>
+            <strong>Server logs:</strong> rolling retention on a short window suitable for
+            operations and security.
+          </li>
+        </ul>
+        <p>
+          When you delete your account, we delete or anonymize personal data within a reasonable
+          timeframe, except where we are required or permitted to retain it (for example,
+          financial records for tax purposes, fraud investigations, or legal claims). On deletion,
+          your trial/device-claim hash may be retained in non-identifiable form to prevent repeat
+          trial abuse.
+        </p>
+
+        <h2>10. Security</h2>
+        <p>
+          We use technical and organizational measures designed to protect your information,
+          including:
+        </p>
+        <ul>
+          <li>HTTPS/TLS for data in transit</li>
+          <li>Password hashing with bcrypt</li>
+          <li>Token hashing (refresh tokens are stored as hashes, never in plaintext)</li>
+          <li>Hashed device fingerprints and hashed IPs for abuse prevention</li>
+          <li>Server-side rate limiting and abuse detection</li>
+          <li>Principle-of-least-privilege access controls</li>
+        </ul>
+        <p>
+          No system is 100% secure. You are responsible for keeping your account credentials and
+          your device secure.
+        </p>
+
+        <h2>11. Your rights and choices</h2>
+        <p>Depending on where you live, you may have rights to:</p>
+        <ul>
+          <li><strong>Access</strong> the personal information we hold about you</li>
+          <li><strong>Correct</strong> inaccurate information</li>
+          <li><strong>Delete</strong> your information (&ldquo;right to be forgotten&rdquo;)</li>
+          <li>
+            <strong>Port</strong> your information (receive a copy in a machine-readable format)
+          </li>
+          <li><strong>Restrict or object</strong> to certain processing</li>
+          <li><strong>Withdraw consent</strong> for processing based on consent</li>
+          <li><strong>Lodge a complaint</strong> with your local data protection authority (EEA/UK)</li>
+        </ul>
+
+        <p>
+          <strong>California residents (CCPA/CPRA).</strong> You have the right to know what
+          categories of personal information we collect, the sources, the purposes, and the
+          categories of recipients; the right to delete; the right to correct; the right to opt
+          out of &ldquo;sale&rdquo; or &ldquo;sharing&rdquo; (we do not sell or share, as defined);
+          and the right to non-discrimination for exercising any of these rights. We do not use
+          sensitive personal information to infer characteristics. To exercise your rights,
+          contact <a href="mailto:cunningbruiser@gmail.com">cunningbruiser@gmail.com</a>.
+        </p>
+
+        <p>
+          <strong>Verification.</strong> We may need to verify your identity before processing a
+          request, typically by confirming control of the email address on the account.
+        </p>
+
+        <p>
+          <strong>Authorized agents.</strong> California residents may use an authorized agent to
+          submit a request, with proof of authorization.
+        </p>
+
+        <h2>12. Children&rsquo;s privacy</h2>
+        <p>
+          Finance Pilot is not directed to children under 13, and we do not knowingly collect
+          personal information from children under 13. If you believe a child under 13 has
+          provided us with personal information, contact us and we will delete it. Users between
+          13 and the age of majority must have parental or guardian consent to use the Service,
+          where such consent is required by local law.
+        </p>
+        <p>
+          In line with Google Play&rsquo;s Families policy, this app is intended for general
+          audiences (adults). It is not designed for, marketed to, or primarily aimed at children.
+        </p>
+
+        <h2>13. International data transfers</h2>
+        <p>
+          We are based in the United States. If you access the Service from outside the United
+          States, your information may be transferred to, stored, and processed in the United
+          States or other countries where our service providers operate. Where required, we use
+          appropriate safeguards (such as Standard Contractual Clauses) for international
+          transfers.
+        </p>
+
+        <h2>14. Do Not Track</h2>
+        <p>
+          Our Service does not currently respond to &ldquo;Do Not Track&rdquo; browser signals. We
+          do not track users across third-party websites for advertising.
+        </p>
+
+        <h2>15. Changes to this policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time. When we make material changes, we
+          will update the &ldquo;Last updated&rdquo; date and, where appropriate, notify you in-app
+          or by email. Continued use of the Service after the update means you accept the revised
+          policy.
+        </p>
+
+        <h2>16. Google Play Data Safety disclosure (summary)</h2>
+        <p>
+          For convenience, our Google Play Data Safety form reflects the following (the form
+          itself is the authoritative source on the Play Store listing):
+        </p>
+        <ul>
+          <li>
+            <strong>Data types collected:</strong>
+            <ul>
+              <li><em>Personal info:</em> email, user IDs (Google account ID).</li>
+              <li>
+                <em>Financial info:</em> user-payment info (purchase records, not card data); other
+                financial info you enter (debts, income, expenses, budgets, goals) is
+                <strong>stored on the device</strong> and processed on the server only to deliver
+                AI features you trigger.
+              </li>
+              <li><em>App activity:</em> in-app actions (AI usage records).</li>
+              <li><em>App info and performance:</em> crash logs, diagnostics (if/when added).</li>
+              <li>
+                <em>Device or other IDs:</em> hashed device fingerprint, used only for fraud/abuse
+                prevention.
+              </li>
+            </ul>
+          </li>
+          <li><strong>Data is encrypted in transit:</strong> Yes (HTTPS/TLS).</li>
+          <li><strong>You can request data deletion:</strong> Yes.</li>
+          <li>
+            <strong>Data shared with third parties:</strong> Yes &mdash; with AI providers
+            (Anthropic, OpenAI), billing providers (Google Play, Stripe), and Google Sign-In, only
+            as needed to provide the Service.
+          </li>
+          <li><strong>Data sold:</strong> No.</li>
+          <li><strong>Used for advertising or marketing:</strong> No.</li>
+        </ul>
+
+        <hr />
+        <p><em>End of Privacy Policy.</em></p>
+      </main>
+
+      <footer class="site-footer">
+        <span>&copy; 2026 Finance Pilot</span>
+        <span>
+          <a href="./privacy.html">Privacy</a> &middot;
+          <a href="./terms.html">Terms</a>
+        </span>
+      </footer>
+    </div>
+  </body>
+</html>
